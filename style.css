@@ -1,44 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f0f5;
+    background-color: #f8f3f6;
     color: #333;
-    margin: 0;
-    padding: 30px;
-    text-align: center;
+    line-height: 1.7;
 }
 
-h1 {
-    color: #800040;
-    font-size: 36px;
-}
-
-h2 {
-    color: #a00060;
-    margin-top: 70px;
-}
-
-p {
-    font-size: 18px;
-    line-height: 1.6;
-}
 nav {
     background-color: #800040;
-    padding: 18px;
+    padding: 20px;
     text-align: center;
-    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
-    font-size: 16px;
+    margin: 12px;
+    font-size: 15px;
     font-weight: bold;
-}
-html {
-    scroll-behavior: smooth;
 }
 
 nav a:hover {
     color: #ffd6e8;
+}
+
+header {
+    background: linear-gradient(135deg, #800040, #a83268);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.welcome {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.intro {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: white;
+    color: #800040;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.main-btn:hover {
+    background-color: #ffd6e8;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(128, 0, 64, 0.10);
+    scroll-margin-top: 90px;
+}
+
+h2 {
+    color: #800040;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 17px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    background-color: #f8e5ee;
+    color: #800040;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.contact-card {
+    text-align: center;
+}
+
+.contact-card .main-btn {
+    background-color: #800040;
+    color: white;
+}
+
+footer {
+    background-color: #800040;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    header {
+        padding: 70px 15px;
+    }
+
+    .card {
+        padding: 25px;
+    }
 }
