@@ -15,18 +15,33 @@ body {
 
 nav {
     background-color: #800040;
-    padding: 20px;
-    text-align: center;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
     position: sticky;
     top: 0;
     z-index: 100;
 }
 
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: bold;
 }
 
@@ -38,7 +53,8 @@ header {
     background: linear-gradient(135deg, #800040, #a83268);
     color: white;
     text-align: center;
-    padding: 100px 20px;
+    padding: 110px 20px;
+    scroll-margin-top: 90px;
 }
 
 .welcome {
@@ -47,13 +63,23 @@ header {
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 42px;
     margin: 15px 0;
 }
 
+h1 span {
+    color: #ffd6e8;
+}
+
+header h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
 .intro {
-    font-size: 18px;
-    margin-bottom: 25px;
+    font-size: 17px;
+    margin: 20px auto;
+    max-width: 600px;
 }
 
 .main-btn {
@@ -72,34 +98,41 @@ h1 {
 }
 
 main {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 0 20px;
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 22px;
 }
 
 .card {
     background-color: white;
-    padding: 35px;
+    padding: 38px;
     margin: 30px 0;
     border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(128, 0, 64, 0.10);
-    scroll-margin-top: 90px;
+    box-shadow: 0 5px 18px rgba(128, 0, 64, 0.10);
+    scroll-margin-top: 100px;
 }
 
 h2 {
     color: #800040;
-    font-size: 27px;
-    margin-bottom: 15px;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #a00060;
+    margin-bottom: 8px;
 }
 
 .card p {
-    font-size: 17px;
+    font-size: 16px;
+    margin-bottom: 10px;
 }
 
 .skills-list {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+    margin-top: 20px;
 }
 
 .skills-list span {
@@ -107,6 +140,18 @@ h2 {
     color: #800040;
     padding: 10px 20px;
     border-radius: 20px;
+    font-weight: bold;
+}
+
+.project-box {
+    background-color: #fcf6f9;
+    padding: 22px;
+    border-left: 4px solid #800040;
+    border-radius: 8px;
+}
+
+.project-tag {
+    color: #800040;
     font-weight: bold;
 }
 
@@ -119,19 +164,31 @@ h2 {
     color: white;
 }
 
+.contact-card .main-btn:hover {
+    background-color: #a83268;
+}
+
 footer {
     background-color: #800040;
     color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    padding: 25px;
+    margin-top: 45px;
 }
 
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 6px;
-        font-size: 13px;
+footer p {
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
     }
 
     h1 {
@@ -139,7 +196,7 @@ footer {
     }
 
     header {
-        padding: 70px 15px;
+        padding: 75px 18px;
     }
 
     .card {
